@@ -1,0 +1,2 @@
+# Claude runtime / ephemeral data — never track these
+skills/*-workspace/
