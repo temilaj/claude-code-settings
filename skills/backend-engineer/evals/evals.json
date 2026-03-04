@@ -1,0 +1,23 @@
+{
+  "skill_name": "backend-engineer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I need to add a PATCH /v1/users/:id/preferences endpoint to update user notification preferences. The user can set emailNotifications (boolean), pushNotifications (boolean), and digestFrequency (daily/weekly/never). Only the authenticated user should be able to update their own preferences. Show me the full implementation including route, validation, controller, service, and repository layers.",
+      "expected_output": "A well-structured endpoint implementation with proper layering (route → validation → controller → service → repository), input validation schema, auth middleware, ownership check, appropriate HTTP status codes, and error handling.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I'm building a Node.js Express API and my error handling is a mess — I have try/catch blocks everywhere returning different formats. Help me design a clean, centralized error handling approach with custom error classes and a global error handler middleware.",
+      "expected_output": "Custom error class hierarchy (AppError base, NotFoundError, ValidationError, AuthError, etc.), a global error handler middleware, example usage in routes, and consistent error response format.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I need to design a database schema for a bookmarking service. Users can create bookmarks with a URL, title, optional description, and tags. They can organize bookmarks into collections. Collections can be shared with other users with different permission levels (view, edit, admin). Show me the schema with proper indexes and explain the design decisions.",
+      "expected_output": "Well-normalized schema with users, bookmarks, collections, bookmark_collections junction, collection_shares tables, appropriate indexes for common query patterns, and clear explanation of design tradeoffs.",
+      "files": []
+    }
+  ]
+}
